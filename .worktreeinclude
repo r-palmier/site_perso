@@ -1,0 +1,4 @@
+# Fichiers locaux ignorés par git à copier dans chaque worktree Claude
+# (syntaxe .gitignore ; seuls les fichiers aussi ignorés par git sont copiés)
+.env
+.env.local
